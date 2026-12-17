@@ -199,7 +199,7 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
         run: |
           cml comment update --repo="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" \
-            --target="pr/$PR_NUMBER" --sha="$EXPERIMENT_SHA" --publish=false \
+            --target="pr/$PR_NUMBER" --publish=false \
             --watermark-title="P3 · rapport expérimental" report/publish.md
 
   gate:
