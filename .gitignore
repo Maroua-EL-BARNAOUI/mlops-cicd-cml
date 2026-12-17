@@ -1,0 +1,16 @@
+/.venv/
+/artifacts/
+/reports/
+__pycache__/
+*.py[cod]
+.coverage*
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+*.pem
+*.key
+*.joblib
+*.tmp
+Thumbs.db
+.DS_Store
