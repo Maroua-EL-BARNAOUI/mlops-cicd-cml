@@ -1,0 +1,52 @@
+{
+  "commit_sha": "359139e62cefcae27c1d989db8a43190db05ad48",
+  "config": {
+    "model": "logistic_regression",
+    "params": {
+      "C": 1.0,
+      "max_iter": 1000
+    },
+    "seed": 42
+  },
+  "elapsed_seconds": 1.1754364999942482,
+  "experiment_id": "logistic-regression",
+  "protocol": {
+    "classification_threshold": 0.5,
+    "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+    "dataset": "Breast Cancer Wisconsin Diagnostic",
+    "features": 30,
+    "partitions": {
+      "test": {
+        "positive": 42,
+        "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+        "size": 114
+      },
+      "train": {
+        "positive": 127,
+        "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+        "size": 341
+      },
+      "validation": {
+        "positive": 43,
+        "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+        "size": 114
+      }
+    },
+    "positive_label": 1,
+    "samples": 569,
+    "seed": 42,
+    "strategy": "stratified 60/20/20; fit train only",
+    "version": 1
+  },
+  "quality_gate": "NOT_EVALUATED",
+  "versions": {
+    "PyYAML": "6.0.2",
+    "joblib": "1.5.1",
+    "matplotlib": "3.10.3",
+    "numpy": "2.2.6",
+    "python": "3.12.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.15.3",
+    "threadpoolctl": "3.6.0"
+  }
+}

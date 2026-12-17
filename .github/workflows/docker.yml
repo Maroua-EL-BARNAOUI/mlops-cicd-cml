@@ -1,0 +1,64 @@
+name: Reproductibilité Docker
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  container:
+    name: Docker · tests et entraînement
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    env:
+      EXPERIMENT_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - uses: docker/setup-buildx-action@v3
+      - name: Image de test
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          target: test
+          load: true
+          tags: p3-ml:test
+          cache-from: type=gha,scope=p3-test
+          cache-to: type=gha,mode=max,scope=p3-test
+      - name: Tests dans Docker
+        run: docker run --rm p3-ml:test
+      - name: Image d'entraînement
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          load: true
+          tags: p3-ml:ci
+          build-args: SOURCE_SHA=${{ env.EXPERIMENT_SHA }}
+          cache-from: type=gha,scope=p3-test
+      - name: Entraînement et export par volume
+        run: |
+          mkdir -p artifacts/docker
+          chmod a+w artifacts/docker
+          docker run --rm --volume "$PWD/artifacts/docker:/outputs" p3-ml:ci
+      - name: Exécution hôte et comparaison
+        run: |
+          python -m pip install -r requirements.txt
+          python -m src.train --final --output artifacts/host
+          python -m src.compare_runtime artifacts/host/result.json artifacts/docker/result.json \
+            --output artifacts/docker/reproducibility.json
+          echo '## Docker · partitions identiques et 10 scores prédictifs concordants' \
+            >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: docker-${{ github.run_id }}-${{ github.run_attempt }}
+          path: artifacts/docker/
+          if-no-files-found: warn
+          retention-days: 30
