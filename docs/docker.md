@@ -31,3 +31,6 @@ Après agrégation, le workflow reprend la configuration choisie sur la validati
 
 
 [Comparaison des dix scores hôte/conteneur produite par GitHub Actions](results/reproducibility-docker.json)
+
+
+Sur la PR de régression, le YAML propose 100 arbres et le rapport sélectionne 200 arbres sur validation. Le contrôle Docker rejoue cette configuration et obtient dix scores identiques entre les environnements Docker et hôte. [Exécution de contrôle](https://github.com/%4D%61%72%6F%75%61%2D%45%4C%2D%42%41%52%4E%41%4F%55%49/mlops-cicd-cml/actions/runs/50086394854).
