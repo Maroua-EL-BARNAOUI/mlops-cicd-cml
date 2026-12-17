@@ -9,7 +9,7 @@ flowchart LR
     C --> D[Pull request]
     D --> E[GitHub Actions]
     E --> F[Tests logiciel]
-    E --> G[Construction et entraînement Docker]
+    I --> G[Reprise du gagnant dans Docker]
     E --> H[Matrice d’entraînement]
     H --> I[Évaluation finale]
     J[(Baseline main)] --> K[Comparaison]

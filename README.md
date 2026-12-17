@@ -10,7 +10,7 @@ Une proposition de modification déclenche les tests et des entraînements repro
 flowchart LR
     A[Commit et push] --> B[GitHub Actions]
     B --> C[Tests, lint et données]
-    B --> D[Tests et entraînement Docker]
+    G --> D[Tests et reprise du gagnant dans Docker]
     B --> E[Matrice Random Forest]
     E --> F[Classement validation]
     F --> G[Test final et baseline]

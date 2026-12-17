@@ -22,6 +22,12 @@ jobs:
           python-version: '3.12'
           cache: pip
           cache-dependency-path: requirements.txt
+      - uses: actions/download-artifact@v8
+        with:
+          name: report-${{ github.run_id }}
+          path: evidence
+      - name: Reprendre la configuration choisie sur validation
+        run: jq -e '.config | select(.model == "random_forest")' evidence/result.json > evidence/selected.yaml
       - uses: docker/setup-buildx-action@v4.4.1
       - name: Image de test
         uses: docker/build-push-action@v7.4.0
@@ -46,11 +52,13 @@ jobs:
         run: |
           mkdir -p artifacts/docker
           chmod a+w artifacts/docker
-          docker run --rm --volume "$PWD/artifacts/docker:/outputs" p3-ml:ci
+          docker run --rm --volume "$PWD/artifacts/docker:/outputs" \
+            --volume "$PWD/evidence/selected.yaml:/tmp/selected.yaml:ro" p3-ml:ci \
+            python -m src.train --config /tmp/selected.yaml --final --output /outputs
       - name: Exécution hôte et comparaison
         run: |
           python -m pip install -r requirements.txt
-          python -m src.train --final --output artifacts/host
+          python -m src.train --config evidence/selected.yaml --final --output artifacts/host
           python -m src.compare_runtime artifacts/host/result.json artifacts/docker/result.json \
             --output artifacts/docker/reproducibility.json
           echo '## Docker · partitions identiques et 10 scores prédictifs concordants' \

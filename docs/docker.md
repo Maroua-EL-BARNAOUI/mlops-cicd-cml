@@ -27,7 +27,7 @@ python -m src.compare_runtime artifacts/host/result.json artifacts/docker/result
   --output artifacts/docker/reproducibility.json
 ```
 
-Le workflow compare les deux partitions, la graine, les hyperparamètres et les versions numériques. Les cinq scores par partition concordent à une tolérance absolue de 10⁻¹². Les temps sont conservés à titre descriptif. [Docker et les volumes](https://docs.docker.com/engine/storage/bind-mounts/)
+Après agrégation, le workflow reprend la configuration choisie sur la validation dans le rapport. Il compare les deux partitions, la graine, les hyperparamètres et les versions numériques. Les cinq scores par partition concordent à une tolérance absolue de 10⁻¹². Les temps sont conservés à titre descriptif. [Docker et les volumes](https://docs.docker.com/engine/storage/bind-mounts/)
 
 
 [Comparaison des dix scores hôte/conteneur produite par GitHub Actions](results/reproducibility-docker.json)
