@@ -1,0 +1,1157 @@
+{
+  "experiments": [
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 5,
+          "min_samples_split": 5,
+          "n_estimators": 50
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.11348977299999774,
+      "experiment_id": "rf-n50-d5-s5",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.9649122807017544,
+          "f1": 0.9523809523809523,
+          "inference_seconds": 0.0023036360000006084,
+          "precision": 0.975609756097561,
+          "recall": 0.9302325581395349,
+          "roc_auc": 0.9950867998689814,
+          "train_seconds": 0.07204485900000179
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "PASS",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 5,
+          "min_samples_split": 5,
+          "n_estimators": 100
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.17660607700000241,
+      "experiment_id": "rf-n100-d5-s5",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.9649122807017544,
+          "f1": 0.9523809523809523,
+          "inference_seconds": 0.002994510000007722,
+          "precision": 0.975609756097561,
+          "recall": 0.9302325581395349,
+          "roc_auc": 0.99475925319358,
+          "train_seconds": 0.09990301000000557
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "PASS",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 5,
+          "min_samples_split": 2,
+          "n_estimators": 50
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.0971984349999957,
+      "experiment_id": "rf-n50-d5-s2",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.9649122807017544,
+          "f1": 0.9512195121951219,
+          "inference_seconds": 0.002048803999997517,
+          "precision": 1.0,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9950867998689813,
+          "train_seconds": 0.059744578999996634
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "PASS",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "n_estimators": 50
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.09662875799995163,
+      "experiment_id": "rf-n50-d10-s2",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.0019013710000308492,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9963969865705863,
+          "train_seconds": 0.06205727100018521
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": null,
+          "min_samples_split": 2,
+          "n_estimators": 50
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.12780355200000315,
+      "experiment_id": "rf-n50-dnone-s2",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.0035084239999960687,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9963969865705863,
+          "train_seconds": 0.07982596200000103
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": null,
+          "min_samples_split": 2,
+          "n_estimators": 200
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.34908423999999627,
+      "experiment_id": "rf-n200-dnone-s2",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.009583058999993455,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9955781198820832,
+          "train_seconds": 0.2997761329999946
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "n_estimators": 100
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.13777974600000675,
+      "experiment_id": "rf-n100-d10-s2",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.003066129000018236,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9955781198820831,
+          "train_seconds": 0.1031209279999814
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": null,
+          "min_samples_split": 2,
+          "n_estimators": 100
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.13447607700004482,
+      "experiment_id": "rf-n100-dnone-s2",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.002381162000006043,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9955781198820831,
+          "train_seconds": 0.10268343600000662
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 10,
+          "min_samples_split": 2,
+          "n_estimators": 200
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.3462389420000136,
+      "experiment_id": "rf-n200-d10-s2",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.00973340400000211,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9954143465443827,
+          "train_seconds": 0.29808815499998786
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 10,
+          "min_samples_split": 5,
+          "n_estimators": 50
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.12413059500001111,
+      "experiment_id": "rf-n50-d10-s5",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.002358903000001078,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9954143465443825,
+          "train_seconds": 0.07478737600000329
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": null,
+          "min_samples_split": 5,
+          "n_estimators": 50
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.130823098999997,
+      "experiment_id": "rf-n50-dnone-s5",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.003618758000001776,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9954143465443825,
+          "train_seconds": 0.08071381699999591
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 5,
+          "min_samples_split": 2,
+          "n_estimators": 100
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.15599446599999567,
+      "experiment_id": "rf-n100-d5-s2",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.0036743419999965,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9954143465443825,
+          "train_seconds": 0.11846508700000413
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 10,
+          "min_samples_split": 5,
+          "n_estimators": 100
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.18041158599999108,
+      "experiment_id": "rf-n100-d10-s5",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.0031081110000172885,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9950867998689813,
+          "train_seconds": 0.10501783600000181
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": null,
+          "min_samples_split": 5,
+          "n_estimators": 100
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.1985498760000155,
+      "experiment_id": "rf-n100-dnone-s5",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.00473497200005113,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.9950867998689813,
+          "train_seconds": 0.1527130940000916
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 10,
+          "min_samples_split": 5,
+          "n_estimators": 200
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.2926030070000252,
+      "experiment_id": "rf-n200-d10-s5",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.005672590000131095,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.99475925319358,
+          "train_seconds": 0.20718536999993376
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": null,
+          "min_samples_split": 5,
+          "n_estimators": 200
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.2884702549999929,
+      "experiment_id": "rf-n200-dnone-s5",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.956140350877193,
+          "f1": 0.9397590361445783,
+          "inference_seconds": 0.005825200000003861,
+          "precision": 0.975,
+          "recall": 0.9069767441860465,
+          "roc_auc": 0.99475925319358,
+          "train_seconds": 0.21026173999999287
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 5,
+          "min_samples_split": 5,
+          "n_estimators": 200
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.244081188999985,
+      "experiment_id": "rf-n200-d5-s5",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.9473684210526315,
+          "f1": 0.926829268292683,
+          "inference_seconds": 0.005714618000070004,
+          "precision": 0.9743589743589743,
+          "recall": 0.8837209302325582,
+          "roc_auc": 0.99475925319358,
+          "train_seconds": 0.19953466399999797
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    },
+    {
+      "commit_sha": "b9e267ddacc2d713c8219685f3e15ea20a575584",
+      "config": {
+        "model": "random_forest",
+        "params": {
+          "max_depth": 5,
+          "min_samples_split": 2,
+          "n_estimators": 200
+        },
+        "seed": 42
+      },
+      "elapsed_seconds": 0.447739012999989,
+      "experiment_id": "rf-n200-d5-s2",
+      "metrics": {
+        "validation": {
+          "accuracy": 0.9473684210526315,
+          "f1": 0.926829268292683,
+          "inference_seconds": 0.005649417000029189,
+          "precision": 0.9743589743589743,
+          "recall": 0.8837209302325582,
+          "roc_auc": 0.9944317065181788,
+          "train_seconds": 0.19993131999996194
+        }
+      },
+      "protocol": {
+        "classification_threshold": 0.5,
+        "data_sha256": "3019c221882c9c756a9b1c76da7ad72cf606ffe8e51791044aeaadeb33efbd12",
+        "dataset": "Breast Cancer Wisconsin Diagnostic",
+        "features": 30,
+        "partitions": {
+          "test": {
+            "positive": 42,
+            "sha256": "038b3fb5a2204e282a037b2a716dd20847152e9ebe80d0f7f2fc3840e5b56232",
+            "size": 114
+          },
+          "train": {
+            "positive": 127,
+            "sha256": "37270a8f67f05ab30d6078453b736edb370c3e241c244c162d4a9f0777fc7f62",
+            "size": 341
+          },
+          "validation": {
+            "positive": 43,
+            "sha256": "82b410c778eb46105ffdaf67b6ff4d9e074c500de56cb2f8f0c99a54ff142795",
+            "size": 114
+          }
+        },
+        "positive_label": 1,
+        "samples": 569,
+        "seed": 42,
+        "strategy": "stratified 60/20/20; fit train only",
+        "version": 1
+      },
+      "quality_gate": "FAIL",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "joblib": "1.5.1",
+        "matplotlib": "3.10.3",
+        "numpy": "2.2.6",
+        "python": "3.12.16",
+        "scikit-learn": "1.6.1",
+        "scipy": "1.15.3",
+        "threadpoolctl": "3.6.0"
+      }
+    }
+  ],
+  "mode": "full"
+}

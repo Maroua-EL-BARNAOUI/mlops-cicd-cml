@@ -29,10 +29,6 @@ jobs:
     if: github.event.action != 'labeled' || github.event.label.name == 'ml-full'
     uses: ./.github/workflows/ci.yml
 
-  docker:
-    if: github.event.action != 'labeled' || github.event.label.name == 'ml-full'
-    uses: ./.github/workflows/docker.yml
-
   plan:
     if: github.event.action != 'labeled' || github.event.label.name == 'ml-full'
     runs-on: ubuntu-24.04
@@ -126,6 +122,10 @@ jobs:
           path: reports/final/
           if-no-files-found: error
           retention-days: 30
+
+  docker:
+    needs: aggregate
+    uses: ./.github/workflows/docker.yml
 
   publish:
     name: Publication CML
